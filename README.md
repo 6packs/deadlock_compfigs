@@ -12,8 +12,6 @@ Five Deadlock mod packs (`.vpk` files): four from [CompLock](https://deadlockcon
 | `pak15_dir.vpk` | **Hit sounds, headshot only**: CompLock's hit sounds with the body-shot sound silenced, so only headshots make a sound. Damage-over-time ticks are silent too, since they used the body-shot sound. | CompLock (jcStani, HoppCX); body-shot edit by 6packs |
 | `pak16_dir.vpk` | **Speed bar**: your current move speed as text plus a 0–20 m/s bar under the crosshair, with a tick at 10 m/s in the middle. The bar is orange below 10 m/s and blue above. | 6packs |
 
-`mods.txt` is CompLock's original notes for pak01–pak03.
-
 None of the five packs change the same game files, so they don't conflict with each other.
 
 ## Setup
@@ -58,7 +56,7 @@ None of the five packs change the same game files, so they don't conflict with e
 
 ### CompLock's gameinfo.gi
 
-CompLock's pack builder also offers its own `gameinfo.gi` with performance settings (`mods.txt` lists the two pack builder settings). If you use CompLock's full `gameinfo.gi`, be aware it includes these lines, which stop the game from drawing anything farther than 7000 units from you, so distant enemies can disappear:
+CompLock's pack builder also offers its own `gameinfo.gi` with performance settings. If you use CompLock's full `gameinfo.gi`, be aware it includes these lines, which stop the game from drawing anything farther than 7000 units from you, so distant enemies can disappear:
 
 ```
 "r_farz" "7000"
@@ -78,11 +76,11 @@ Delete the five `.vpk` files from the `addons` folder. To also undo the `gameinf
 
 ## Credits
 
-- **CompLock** (pak01, pak02, pak03, pak15, `mods.txt`) by jcStani and HoppCX: [deadlockconfig.com](https://deadlockconfig.com). Their pack builder is the best place to get the latest versions.
+- **CompLock** (pak01, pak02, pak03, pak15) by jcStani and HoppCX: [deadlockconfig.com](https://deadlockconfig.com). Their pack builder is the best place to get the latest versions.
 - **Body-shot edit** (pak15) and **speed bar** (pak16) by 6packs. The speed bar is built on Deadlock's own speedometer panel.
 
 These packs are unofficial game mods. Use them at your own risk.
 
 ## License
 
-The MIT license in this repo covers the speed bar (pak16) and this README. pak01–pak03, the hit sounds in pak15 and `mods.txt` belong to CompLock's authors. They're included here with credit and aren't covered by the MIT license.
+The MIT license in this repo covers the speed bar (pak16) and this README. pak01–pak03 and the hit sounds in pak15 belong to CompLock's authors. They're included here with credit and aren't covered by the MIT license.
