@@ -43,15 +43,13 @@ None of the five packs change the same game files, so they don't conflict with e
 ### If you already have other mods
 
 - Files named `pakNN_dir.vpk` load in number order, and the lower number wins when two packs change the same file. If you already have a pack with one of these numbers, rename one of them to a free number (for example `pak20_dir.vpk`).
-- pak16 only replaces `panorama/styles/hud_movement_speed.vcss_c`, so it works alongside any HUD mod that doesn't touch that file.
+- pak16 only replaces the speedometer's own files (`panorama/layout/hud_movement_speed.vxml_c` and `panorama/styles/hud_movement_speed.vcss_c`) and adds `panorama/scripts/hud_speed_bar.vjs_c`, so it works alongside any HUD mod that doesn't touch those files.
 
 ## Notes
 
 ### Speed bar (pak16)
 
-- The game fills its speed bar relative to your hero's **base** speed (from 0 to twice base), and the HUD doesn't tell a mod which hero you're playing. The 0–20 m/s scale is set for a typical hero with a 6.8 m/s base speed, where the tick is exactly 10 m/s.
-- On other heroes the tick is a little off: about 9 m/s on the slowest heroes (6.2 m/s base) and about 12 m/s on the fastest (8.2 m/s base). The speed number above the bar is always exact.
-- The bar can't fill past twice your hero's base speed (about 12–16 m/s), so very fast dashes max out there.
+- A small script fills the bar from the speed number the game shows, so it's exact on every hero: the fill reaches the tick at exactly 10 m/s and the bar is full at 20 m/s or faster.
 - The bar is hidden while the shop is open.
 
 ### CompLock's gameinfo.gi
