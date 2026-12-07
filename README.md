@@ -1,3 +1,5 @@
+<img width="1693" height="1045" alt="image" src="https://github.com/user-attachments/assets/9229b0d8-ca14-47df-9a8b-5df122a99e65" />
+
 # Deadlock mod setup: CompLock + speed bar
 
 Five Deadlock mod packs (`.vpk` files): four from [CompLock](https://deadlockconfig.com), one of them edited, and a new speed bar.
